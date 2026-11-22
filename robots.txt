@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://aditya-kumar401.github.io/history-website/sitemap.xml
